@@ -1,0 +1,5 @@
+name = "wyymusic-api"
+main = "src/index.js"
+compatibility_date = "2025-06-01"
+
+# 只使用 WebCrypto + fetch，不依赖 Node 内置模块，因此不需要 nodejs_compat

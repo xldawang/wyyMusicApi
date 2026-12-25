@@ -1,0 +1,14 @@
+{
+  "name": "wyymusic-api-worker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "网易云音乐 API 的 Cloudflare Workers 精简实现（仅保留前端用到的接口）",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.42.0"
+  }
+}
